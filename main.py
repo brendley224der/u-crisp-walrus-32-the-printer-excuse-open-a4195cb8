@@ -6,7 +6,11 @@ Pure Python standard library only. Deterministic: the same line every run.
 
 import os
 
-LINE = "The printer printed page one perfectly, saw the other forty-nine coming, and retired on the spot."
+MAX_CHARS = 160
+
+LINE = "The printer printed page one perfectly, counted the other forty-nine behind it, and retired on the spot."
+
+assert 1 <= len(LINE) <= MAX_CHARS, "excuse line must be 1-160 chars"
 
 
 def main():
